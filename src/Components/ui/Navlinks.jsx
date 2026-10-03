@@ -5,7 +5,7 @@ import Projects from "../Sections/Projects";
 function Navlinks() {
   return (
     <div className="w-full flex items-center justify-evenly h-full">
-      <Link className="hover:text-neon " to="/Aboutme">
+      <Link className="hover:text-neon " to="/AboutMe">
         About
       </Link>
 

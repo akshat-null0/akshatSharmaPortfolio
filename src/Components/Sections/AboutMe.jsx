@@ -70,11 +70,11 @@ function AboutMe() {
           Currently seeking internship and junior developer roles.
         </p>
         <div className="inline-flex gap-6 p-2.5">
-          <Button
+          {/* <Button
             label="Projects"
             icon={<MoveRight size={16} />}
             href="#resume"
-          />
+          /> */}
           <Button
             label=" GitHub "
             icon={<MoveUpRight size={16} />}
