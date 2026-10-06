@@ -1,87 +1,76 @@
 import React from "react";
 import Button from "../ui/Button";
-import { MoveRight, MoveUpRight } from "lucide-react";
+import { MoveUpRight } from "lucide-react";
 
 function AboutMe() {
   return (
-    <div className="bg-brand-bg h-screen w-screen flex justify-center items-center ">
-      {/* left div */}
-      <div className="w-[50%] h-full bg-neon ">
-        {/* top div */}
-        <div className="h-[50%] w-full flex justify-between  ">
-          <div className="flex flex-col w-[50%] items-center justify-center gap-6">
-            <span className="text-black/90 text-7xl font-black select-none top-40  font-mono ">
-            PORTFOLIO
-          </span>
-            <span className="text-black/70 text-7xl font-black select-none top-40  font-mono ">
-            PORTFOLIO
-          </span>
-            <span className="text-black/50 text-7xl font-black select-none top-40  font-mono ">
-            PORTFOLIO
-          </span>
-            <span className="text-black/30 text-7xl font-black select-none top-40  font-mono ">
-            PORTFOLIO
-          </span>
-            <span className="text-black/10 text-7xl font-black select-none top-40  font-mono ">
-            PORTFOLIO
-          </span>
+    <div className="bg-brand-bg min-h-screen w-full flex flex-col lg:flex-row justify-center items-center pt-20 lg:pt-0 overflow-x-hidden">
+      
+      {/* Left Column (Neon Poster) */}
+      <div className="w-full lg:w-1/2 min-h-[550px] lg:h-full bg-neon flex flex-col justify-between p-6 sm:p-10 lg:p-12 relative overflow-hidden">
+        
+        {/* Top Section */}
+        <div className="w-full flex flex-row justify-between items-start">
+          {/* Repeating PORTFOLIO text stack */}
+          <div className="flex flex-col select-none font-mono font-black leading-none tracking-tight">
+            <span className="text-black/90 text-4xl sm:text-6xl xl:text-7xl">PORTFOLIO</span>
+            <span className="text-black/70 text-4xl sm:text-6xl xl:text-7xl">PORTFOLIO</span>
+            <span className="text-black/50 text-4xl sm:text-6xl xl:text-7xl">PORTFOLIO</span>
+            <span className="text-black/30 text-4xl sm:text-6xl xl:text-7xl">PORTFOLIO</span>
+            <span className="text-black/15 text-4xl sm:text-6xl xl:text-7xl">PORTFOLIO</span>
           </div>
-          
-          <span className="flex justify-center items-center mt-20 bg-brand-bg h-fit left-120 text-3xl  text-neon  ">
-            OPEN FOR INTERNSHIPS
-          </span>
+
+          {/* Badge */}
+          <div className="bg-brand-bg text-neon px-3 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-mono font-bold tracking-wider rounded self-start shadow-md uppercase">
+            Open For Internships
+          </div>
         </div>
-        {/* bottom div */}
-        <div className="flex flex-row justify-between ">
-          {/* sub left div */}
-          <div className="flex justify-center items-center h-full">
-            {/* photo frame */}
-            <div className="h-100 w-100 bg-brand-white mx-13 -rotate-8">
-              <div className="w-full h-full -rotate-8">
-                <img
-                  className=" h-full w-full object-cover"
-                  src="/Images/profile.jpg"
-                  alt=""
-                />
-              </div>
-            </div>
+
+        {/* Bottom Section */}
+        <div className="w-full flex flex-col sm:flex-row items-center justify-between gap-6 mt-8 lg:mt-0">
+          
+          {/* Photo Frame */}
+          <div className="relative w-44 h-44 sm:w-56 sm:h-56 lg:w-64 lg:h-64 bg-brand-white p-2 shadow-2xl -rotate-6 transition-transform hover:rotate-0 duration-300">
+            <img
+              className="h-full w-full object-cover"
+              src="/Images/profile.jpg"
+              alt="Akshat Sharma"
+            />
           </div>
-          {/* sub right div */}
-          <div className="flex flex-col  justify-center items-center text-brand-bg m-10">
-            <span className="font-jakarta font-extrabold text-4xl m-1.5 ">
+
+          {/* Name & Title */}
+          <div className="flex flex-col items-center sm:items-end text-brand-bg text-center sm:text-right">
+            <span className="font-jakarta font-black text-2xl sm:text-3xl lg:text-4xl tracking-tight">
               AKSHAT-SHARMA
             </span>
-            <span className="font-jakarta text-2xl gap-1 m-1.5">
+            <span className="font-jakarta font-semibold text-base sm:text-xl text-black/80 mt-1">
               MERN Stack Developer
             </span>
           </div>
         </div>
       </div>
-      {/* right div */}
-      <div className="flex flex-col justify-center p-15 w-[50%]">
-        <p className="text-brand-white text-5xl font-mono p-3">
-          Building dynamic full-stack applications with the MERN stack — from
-          intuitive UI to reliable server logic.
+
+      {/* Right Column (Bio & Intro) */}
+      <div className="w-full lg:w-1/2 flex flex-col justify-center px-6 sm:px-12 lg:px-16 py-12 lg:py-0 gap-6">
+        
+        <h1 className="text-brand-white text-2xl sm:text-4xl lg:text-5xl font-mono font-bold leading-tight">
+          Building dynamic full-stack applications with the MERN stack — from intuitive UI to reliable server logic.
+        </h1>
+
+        <p className="text-gray-400 text-sm sm:text-base lg:text-lg font-space leading-relaxed max-w-xl">
+          Full-stack web developer working across React, Node.js, Express, and MongoDB. Enthusiastic about creating fast, responsive products and always eager to take on challenging problems in a collaborative team. Currently seeking internship and junior developer roles.
         </p>
-        <p className="text-gray-400 text-xl p-3 font-space leading-7">
-          Full-stack web developer working across React, Node.js, Express, and
-          MongoDB. Enthusiastic about creating fast, responsive products and
-          always eager to take on challenging problems in a collaborative team.
-          Currently seeking internship and junior developer roles.
-        </p>
-        <div className="inline-flex gap-6 p-2.5">
-          {/* <Button
-            label="Projects"
-            icon={<MoveRight size={16} />}
-            href="#resume"
-          /> */}
+
+        <div className="pt-2">
           <Button
-            label=" GitHub "
-            icon={<MoveUpRight size={16} />}
+            label="GitHub"
+            icon={<MoveUpRight size={18} />}
             href="https://github.com/akshat69sh"
           />
         </div>
+
       </div>
+
     </div>
   );
 }
