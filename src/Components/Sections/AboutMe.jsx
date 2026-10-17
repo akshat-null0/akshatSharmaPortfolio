@@ -51,7 +51,7 @@ function AboutMe() {
       </div>
 
       {/* Right Column (Bio & Intro) */}
-      <div className="w-full lg:w-1/2 flex flex-col justify-center px-6 sm:px-12 lg:px-16 py-12 lg:py-0 gap-6">
+      <div className="w-full lg:w-1/2 flex flex-col justify-center px-6 sm:px-12 lg:px-8 py-12 lg:py-20 gap-6 ">
         
         <h1 className="text-brand-white text-2xl sm:text-4xl lg:text-5xl font-mono font-bold leading-tight">
           Building dynamic full-stack applications with the MERN stack — from intuitive UI to reliable server logic.
