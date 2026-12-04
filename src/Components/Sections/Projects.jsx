@@ -7,8 +7,8 @@ const projectData = [
     description:
       "A responsive portfolio website featuring a modern hero section, project showcase grid, skills overview, and integrated contact links.",
     tags: ["HTML5", "CSS3", "Responsive Design"],
-    liveUrl: "https://thomas-northman-portfolio.netlify.app/",
-    githubUrl: "https://github.com/akshat-null0/Thomas-Northman-HTML-CSS-",
+    liveUrl: "https://thomas-northman-website.vercel.app",
+    githubUrl: "https://github.com/akshat-null0/thomas-northman-website.git",
     image: "/Images/ThomasNorthman.png",
   },
   {
@@ -17,8 +17,8 @@ const projectData = [
     description:
       "An interactive web calculator supporting standard arithmetic operations, dynamic display updates, and a responsive interface.",
     tags: ["JavaScript", "HTML5", "CSS3"],
-    liveUrl: "https://calculator-io-app.netlify.app/",
-    githubUrl: "",
+    liveUrl: "https://calculatorio-zeta.vercel.app",
+    githubUrl: "https://github.com/akshat-null0/Calculator.io.git",
     image: "/Images/calculator.png",
   },
 ];
