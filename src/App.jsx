@@ -1,4 +1,3 @@
-import { useState } from "react";
 import "./App.css";
 import Header from "./Components/Header/Header";
 import AboutMe from "./Components/Sections/AboutMe";
@@ -8,8 +7,6 @@ import Contact from "./Components/Sections/Contact";
 import Resume from "./Components/Sections/Resume";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
       <Header />

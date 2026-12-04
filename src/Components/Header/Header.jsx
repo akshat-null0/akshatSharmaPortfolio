@@ -1,5 +1,3 @@
-import React from "react";
-
 import Navlinks from "../ui/Navlinks";
 
 function Header() {

@@ -1,4 +1,3 @@
-import React from "react";
 import { ExternalLink, Code2 } from "lucide-react";
 
 const projectData = [
@@ -9,7 +8,7 @@ const projectData = [
       "A responsive portfolio website featuring a modern hero section, project showcase grid, skills overview, and integrated contact links.",
     tags: ["HTML5", "CSS3", "Responsive Design"],
     liveUrl: "https://thomas-northman-portfolio.netlify.app/",
-    githubUrl: "https://github.com/akshat69sh/Thomas-Northman-HTML-CSS-.git",
+    githubUrl: "https://github.com/akshat-null0/Thomas-Northman-HTML-CSS-",
     image: "/Images/ThomasNorthman.png",
   },
   {

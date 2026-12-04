@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import Projects from "../Sections/Projects";
 
 function Navlinks() {
   return (

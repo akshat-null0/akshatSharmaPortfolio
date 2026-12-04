@@ -1,4 +1,3 @@
-import React from "react";
 import Button from "../ui/Button";
 import { MoveUpRight } from "lucide-react";
 
@@ -65,7 +64,7 @@ function AboutMe() {
           <Button
             label="GitHub"
             icon={<MoveUpRight size={18} />}
-            href="https://github.com/akshat69sh"
+            href="https://github.com/akshat-null0"
           />
         </div>
 

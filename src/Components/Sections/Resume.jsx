@@ -1,4 +1,3 @@
-import React from "react";
 import { CornerDownRight, SquareChevronRight } from "lucide-react";
 
 function Resume() {
